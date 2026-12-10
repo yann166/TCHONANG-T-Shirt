@@ -83,4 +83,4 @@ TCHONANG
 ## Acknowledgments
 This project was completed as part of Harvard's CS50P – Introduction to Programming with Python, Problem Set 6.
 
-This project was completed as part of Harvard's CS50P – Introduction to Programming with Python, Problem Set 6.
+
