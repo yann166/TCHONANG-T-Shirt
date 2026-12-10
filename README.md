@@ -39,26 +39,48 @@ The program automatically resizes and crops the original photo before overlaying
 
 ### Photo 1
 
-| Before | After |
-| ------ | ----- |
-| ![Before 1](images/before1.jpg) | ![After 1](images/after1.jpg) |
+<table>
+  <tr>
+    <th width="50%">Before</th>
+    <th width="50%">After</th>
+  </tr>
+  <tr>
+    <td><img src="images/before1.jpg" width="100%" /></td>
+    <td><img src="images/after1.jpg" width="100%" /></td>
+  </tr>
+</table>
 
 ### Photo 2
 
-| Before | After |
-| ------ | ----- |
-| ![Before 2](images/before2.jpg) | ![After 2](images/after2.jpg) |
+<table>
+  <tr>
+    <th width="50%">Before</th>
+    <th width="50%">After</th>
+  </tr>
+  <tr>
+    <td><img src="images/before2.jpg" width="100%" /></td>
+    <td><img src="images/after2.jpg" width="100%" /></td>
+  </tr>
+</table>
 
 ### Photo 3
 
-| Before | After |
-| ------ | ----- |
-| ![Before 3](images/before3.jpg) | ![After 3](images/after3.jpg) |
+<table>
+  <tr>
+    <th width="50%">Before</th>
+    <th width="50%">After</th>
+  </tr>
+  <tr>
+    <td><img src="images/before3.jpg" width="100%" /></td>
+    <td><img src="images/after3.jpg" width="100%" /></td>
+  </tr>
+</table>
 
 ## Author
 
 TCHONANG
 
 ## Acknowledgments
+This project was completed as part of Harvard's CS50P – Introduction to Programming with Python, Problem Set 6.
 
 This project was completed as part of Harvard's CS50P – Introduction to Programming with Python, Problem Set 6.
